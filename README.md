@@ -8,7 +8,7 @@ app in front, and the servers and pipelines they run on.
 ### Selected work
 
 **[Tasheel](https://github.com/EngMohamadIsmail/tasheel-showcase)**: a platform that runs many
-independent online stores from one core, with two stores in production. 72 custom Odoo 20 modules, a Next.js website, a React
+independent online stores from one core, with one store live and a second in pilot. 72 custom Odoo 20 modules, a Next.js website, a React
 Native app and a control panel for operations, covered by 500+ automated tests. The repository shows
 the product and its architecture; the source code is private.
 
